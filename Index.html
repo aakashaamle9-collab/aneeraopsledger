@@ -1,0 +1,1589 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zorphea Compliance | India DPDP Act 2023 &amp; Virtual DPO Services</title>
+  <meta name="description" content="Independent data privacy and India DPDP Act 2023 compliance consultancy offering fixed-price DPDP readiness packages, Virtual DPO retainers, and standalone compliance documents in USD and INR." />
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            slateNavy: '#1F2632',
+            slateNavyLight: '#293242',
+            gold: '#C9A86A',
+            goldLight: '#DBC08A',
+            ivory: '#FAF9F6',
+            bronze: '#8C6A5B',
+            bronzeDark: '#725447',
+            tan: '#B88B67',
+            champagne: '#D9D2C3',
+            charcoal: '#1F1E1C',
+            muted: '#57534E',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            luxury: '0 24px 54px -24px rgba(31, 38, 50, 0.18)',
+            subtle: '0 10px 26px -14px rgba(140, 106, 91, 0.16)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #1F1E1C;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Frosted glass card surfaces */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid #D9D2C3;
+    }
+
+    .glass-champagne {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.92) 0%, rgba(217, 210, 195, 0.32) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(140, 106, 91, 0.38);
+    }
+
+    /* Accordion smooth transition */
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.28s ease;
+    }
+
+    .faq-item.open .faq-content {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-inner {
+      overflow: hidden;
+    }
+
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF9F6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D9D2C3;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #8C6A5B;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-champagne/60 selection:text-charcoal">
+
+  <!-- ==================== 1. STICKY NAVIGATION BAR (#1F2632) ==================== -->
+  <header class="sticky top-0 z-40 bg-slateNavy/95 backdrop-blur-md border-b border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Wordmark (Text-Only) -->
+        <a href="#top" class="flex items-center group focus:outline-none">
+          <span class="font-serif text-xl sm:text-2xl font-semibold tracking-[0.14em] uppercase text-gold leading-none">Zorphea</span>
+          <span class="border-l border-gold/35 pl-3 ml-3 text-[10px] sm:text-[11px] tracking-[0.24em] uppercase text-champagne font-medium leading-none">
+            COMPLIANCE
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-champagne/85">
+          <a href="#packages" class="hover:text-gold transition-colors">DPDP Packages</a>
+          <a href="#vdpo" class="hover:text-gold transition-colors">Virtual DPO</a>
+          <a href="#documents" class="hover:text-gold transition-colors">Documents</a>
+          <a href="#process" class="hover:text-gold transition-colors">Process</a>
+          <a href="#faq" class="hover:text-gold transition-colors">FAQ</a>
+        </nav>
+
+        <!-- Right Controls: USD/INR Toggle + CTA + Mobile Menu -->
+        <div class="flex items-center gap-3">
+          <div class="hidden sm:inline-flex items-center p-1 rounded-full bg-slateNavyLight border border-gold/30" role="group" aria-label="Currency selector">
+            <button type="button" data-currency="USD" onclick="setCurrency('USD')" class="currency-btn-dark px-3 py-1 rounded-full text-xs font-medium transition-all duration-200">
+              USD $
+            </button>
+            <button type="button" data-currency="INR" onclick="setCurrency('INR')" class="currency-btn-dark px-3 py-1 rounded-full text-xs font-medium transition-all duration-200">
+              INR ₹
+            </button>
+          </div>
+
+          <button
+            type="button"
+            onclick="openInquiryModal('consultation')"
+            class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium text-slateNavy bg-gold hover:bg-goldLight rounded-lg transition-all duration-200 shadow-sm"
+          >
+            Book Readiness Call
+          </button>
+
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            class="lg:hidden p-2.5 rounded-lg border border-gold/30 text-champagne hover:bg-slateNavyLight transition-colors"
+          >
+            <!-- Menu Icon -->
+            <svg id="menuIconOpen" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" y1="6" x2="20" y2="6"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+            <!-- Close Icon -->
+            <svg id="menuIconClose" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-gold/15 bg-slateNavy">
+      <div class="px-4 py-5 space-y-2">
+        <div class="flex items-center justify-between px-3 pb-3 mb-2 border-b border-gold/15">
+          <span class="text-xs uppercase tracking-[0.14em] text-champagne/75 font-medium">Display Currency</span>
+          <div class="inline-flex items-center p-1 rounded-full bg-slateNavyLight border border-gold/30" role="group" aria-label="Mobile currency selector">
+            <button type="button" data-currency="USD" onclick="setCurrency('USD')" class="currency-btn-dark px-3 py-1 rounded-full text-xs font-medium transition-all duration-200">
+              USD $
+            </button>
+            <button type="button" data-currency="INR" onclick="setCurrency('INR')" class="currency-btn-dark px-3 py-1 rounded-full text-xs font-medium transition-all duration-200">
+              INR ₹
+            </button>
+          </div>
+        </div>
+
+        <a href="#packages" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-champagne hover:bg-slateNavyLight hover:text-gold transition-colors">DPDP Packages</a>
+        <a href="#vdpo" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-champagne hover:bg-slateNavyLight hover:text-gold transition-colors">Virtual DPO</a>
+        <a href="#documents" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-champagne hover:bg-slateNavyLight hover:text-gold transition-colors">Documents</a>
+        <a href="#process" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-champagne hover:bg-slateNavyLight hover:text-gold transition-colors">Process</a>
+        <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-champagne hover:bg-slateNavyLight hover:text-gold transition-colors">FAQ</a>
+        <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-champagne hover:bg-slateNavyLight hover:text-gold transition-colors">Contact</a>
+        <div class="pt-3">
+          <button
+            type="button"
+            onclick="closeMobileMenu(); openInquiryModal('consultation')"
+            class="w-full px-5 py-3 text-sm font-medium text-slateNavy bg-gold hover:bg-goldLight rounded-lg transition-colors"
+          >
+            Book Readiness Call
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== 2. HERO SECTION (#FAF9F6) ==================== -->
+    <section class="relative pt-16 pb-20 sm:pt-24 sm:pb-28 overflow-hidden">
+      <!-- Subtle ambient architectural accent -->
+      <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        <div class="absolute -top-24 right-0 w-[34rem] h-[34rem] rounded-full bg-champagne/35 blur-3xl"></div>
+        <div class="absolute bottom-0 -left-24 w-[28rem] h-[28rem] rounded-full bg-tan/15 blur-3xl"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-bronze/25 bg-white/80 mb-6">
+            <span class="w-1.5 h-1.5 rounded-full bg-bronze"></span>
+            <span class="text-[11px] sm:text-xs font-medium tracking-[0.16em] uppercase text-bronze">
+              India DPDP Act 2023 &amp; Global Privacy Readiness
+            </span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoal tracking-tight leading-[1.12]">
+            Operational DPDP Compliance. Clear Scope. Fixed Pricing.
+          </h1>
+
+          <p class="mt-6 text-base sm:text-lg text-muted leading-relaxed max-w-2xl">
+            Prepare your website, data workflows, and vendor stack ahead of the May 13, 2027 DPDP enforcement deadline and mitigate penalties of up to INR 250 Crore—without bloated legal retainers.
+          </p>
+
+          <div class="mt-9 flex flex-col sm:flex-row gap-4">
+            <a
+              href="#packages"
+              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-medium text-ivory bg-bronze hover:bg-bronzeDark rounded-lg transition-all duration-200 shadow-luxury"
+            >
+              View DPDP Packages
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a
+              href="#documents"
+              class="inline-flex items-center justify-center px-7 py-3.5 text-sm font-medium text-bronze border border-bronze/45 bg-white/70 hover:bg-champagne/30 rounded-lg transition-all duration-200"
+            >
+              Explore Standalone Documents
+            </a>
+          </div>
+        </div>
+
+        <!-- 4-Column Trust Strip -->
+        <div class="mt-16 sm:mt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div class="glass-card rounded-xl p-5 sm:p-6">
+            <div class="flex items-center justify-between">
+              <p class="text-xs uppercase tracking-[0.14em] text-bronze font-medium">Enforcement</p>
+              <svg class="w-4 h-4 text-tan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <p class="mt-2.5 font-serif text-xl sm:text-2xl font-semibold text-charcoal">May 13, 2027</p>
+            <p class="mt-1 text-xs text-muted">May 13, 2027 Enforcement</p>
+          </div>
+
+          <div class="glass-card rounded-xl p-5 sm:p-6">
+            <div class="flex items-center justify-between">
+              <p class="text-xs uppercase tracking-[0.14em] text-bronze font-medium">Exposure Cap</p>
+              <svg class="w-4 h-4 text-tan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+            </div>
+            <p class="mt-2.5 font-serif text-xl sm:text-2xl font-semibold text-charcoal">Up to INR 250 Cr</p>
+            <p class="mt-1 text-xs text-muted">Up to INR 250 Cr Penalty Risk</p>
+          </div>
+
+          <div class="glass-card rounded-xl p-5 sm:p-6">
+            <div class="flex items-center justify-between">
+              <p class="text-xs uppercase tracking-[0.14em] text-bronze font-medium">Pricing Model</p>
+              <svg class="w-4 h-4 text-tan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <polyline points="9 15 11 17 15 13"></polyline>
+              </svg>
+            </div>
+            <p class="mt-2.5 font-serif text-xl sm:text-2xl font-semibold text-charcoal">100% Fixed-Scope</p>
+            <p class="mt-1 text-xs text-muted">100% Fixed-Scope Pricing</p>
+          </div>
+
+          <div class="glass-card rounded-xl p-5 sm:p-6">
+            <div class="flex items-center justify-between">
+              <p class="text-xs uppercase tracking-[0.14em] text-bronze font-medium">Deliverables</p>
+              <svg class="w-4 h-4 text-tan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <p class="mt-2.5 font-serif text-xl sm:text-2xl font-semibold text-charcoal">End-to-End</p>
+            <p class="mt-1 text-xs text-muted">End-to-End Operational Documentation</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. DPDP COMPLIANCE PACKAGES ==================== -->
+    <section id="packages" class="py-20 sm:py-24 border-t border-champagne">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <p class="text-xs font-medium tracking-[0.18em] uppercase text-bronze">One-Time Implementation</p>
+            <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-semibold text-charcoal">DPDP Compliance Packages</h2>
+            <p class="mt-3 text-base text-muted">
+              Fixed-fee operational documentation built around your actual forms, CRM, analytics, and vendor stack.
+            </p>
+          </div>
+
+          <!-- Synced USD / INR Pill Toggle -->
+          <div class="inline-flex items-center self-start md:self-auto p-1 rounded-full bg-white border border-champagne shadow-sm" role="group" aria-label="Package currency selector">
+            <button type="button" data-currency="USD" onclick="setCurrency('USD')" class="currency-btn-light px-4 py-1.5 rounded-full text-xs font-medium transition-all duration-200">
+              USD $
+            </button>
+            <button type="button" data-currency="INR" onclick="setCurrency('INR')" class="currency-btn-light px-4 py-1.5 rounded-full text-xs font-medium transition-all duration-200">
+              INR ₹
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+          <!-- Tier 1: Starter Readiness -->
+          <div class="glass-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between shadow-subtle">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-serif text-2xl font-semibold text-charcoal">Starter Readiness</h3>
+                <span class="text-xs uppercase tracking-[0.12em] text-bronze font-medium shrink-0">One-Time</span>
+              </div>
+              <div class="mt-2.5">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-md bg-champagne/40 border border-bronze/20 text-[11px] font-medium tracking-wide text-bronze">
+                  Single Website / Solo Operator
+                </span>
+              </div>
+              <p class="mt-3 text-sm text-muted">
+                Ideal for brochure websites, early startups, and solo operators.
+              </p>
+
+              <div class="mt-6 pb-6 border-b border-champagne">
+                <div class="flex items-baseline gap-1.5">
+                  <span id="price-starter" class="font-serif text-4xl font-semibold text-charcoal">$150</span>
+                  <span class="currency-code text-sm text-muted font-medium">USD</span>
+                </div>
+              </div>
+
+              <ul class="mt-6 space-y-3.5 text-sm text-charcoal/90">
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Custom DPDP Website Privacy Notice</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Cookie Policy &amp; Equal-Weight Banner Copy</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Layered Form Consent &amp; Unticked Checkbox Copy</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Basic Website Privacy Gap Checklist</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>1 Round of Revisions</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              id="cta-starter"
+              type="button"
+              onclick="openInquiryModal('starter')"
+              class="mt-8 w-full py-3.5 px-5 rounded-lg border border-bronze text-bronze hover:bg-bronze hover:text-ivory text-sm font-medium transition-all duration-200"
+            >
+              Select Starter ($150)
+            </button>
+          </div>
+
+          <!-- Tier 2: Operational Compliance (Most Popular) -->
+          <div class="relative glass-champagne rounded-2xl p-7 sm:p-8 flex flex-col justify-between shadow-luxury ring-1 ring-bronze/25">
+            <div class="absolute -top-3.5 right-6">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-tan text-ivory text-[11px] font-medium uppercase tracking-[0.14em] shadow-sm">
+                Most Popular
+              </span>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-serif text-2xl font-semibold text-charcoal">Operational Compliance</h3>
+                <span class="text-xs uppercase tracking-[0.12em] text-bronze font-medium shrink-0">One-Time</span>
+              </div>
+              <div class="mt-2.5">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-md bg-white/80 border border-bronze/25 text-[11px] font-medium tracking-wide text-bronze">
+                  Up to 2 Core Departments
+                </span>
+              </div>
+              <p class="mt-3 text-sm text-muted">
+                Ideal for growing SaaS, e-commerce, and lead-generation businesses.
+              </p>
+
+              <div class="mt-6 pb-6 border-b border-bronze/20">
+                <div class="flex items-baseline gap-1.5">
+                  <span id="price-operational" class="font-serif text-4xl font-semibold text-charcoal">$300</span>
+                  <span class="currency-code text-sm text-muted font-medium">USD</span>
+                </div>
+              </div>
+
+              <ul class="mt-6 space-y-3.5 text-sm text-charcoal/90">
+                <li class="flex items-start gap-3 font-medium text-bronze">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Everything in Starter Readiness</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Data Flow Mapping &amp; RoPA (Up to 2 Departments)</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Data Principal Rights (DSAR) &amp; Grievance Redressal Workflow</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Data Retention &amp; Erasure Policy</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Up to 3 Third-Party Vendor DPA Templates</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Consent Log Architecture Recommendations</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              id="cta-operational"
+              type="button"
+              onclick="openInquiryModal('operational')"
+              class="mt-8 w-full py-3.5 px-5 rounded-lg bg-bronze hover:bg-bronzeDark text-ivory text-sm font-medium transition-all duration-200 shadow-subtle"
+            >
+              Select Operational ($300)
+            </button>
+          </div>
+
+          <!-- Tier 3: Complete DPDP Pack -->
+          <div class="glass-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between shadow-subtle">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-serif text-2xl font-semibold text-charcoal">Complete DPDP Pack</h3>
+                <span class="text-xs uppercase tracking-[0.12em] text-bronze font-medium shrink-0">One-Time</span>
+              </div>
+              <div class="mt-2.5">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-md bg-champagne/40 border border-bronze/20 text-[11px] font-medium tracking-wide text-bronze">
+                  Up to 3 Core Departments
+                </span>
+              </div>
+              <p class="mt-3 text-sm text-muted">
+                Ideal for multi-tool platforms, agencies, and high-volume data fiduciaries.
+              </p>
+
+              <div class="mt-6 pb-6 border-b border-champagne">
+                <div class="flex items-baseline gap-1.5">
+                  <span id="price-complete" class="font-serif text-4xl font-semibold text-charcoal">$500</span>
+                  <span class="currency-code text-sm text-muted font-medium">USD</span>
+                </div>
+              </div>
+
+              <ul class="mt-6 space-y-3.5 text-sm text-charcoal/90">
+                <li class="flex items-start gap-3 font-medium text-bronze">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Everything in Operational Compliance</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Data Flow Mapping &amp; RoPA (Up to 3 Departments)</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>72-Hour Personal Data Breach Response Playbook</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Employee Data Protection Policy</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Up to 10 Vendor DPA Templates &amp; Processor Register</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Full Technical Stack &amp; Consent Log Audit (Forms, CRM, Analytics)</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-bronze shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>30 Days Post-Delivery Implementation Support</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              id="cta-complete"
+              type="button"
+              onclick="openInquiryModal('complete')"
+              class="mt-8 w-full py-3.5 px-5 rounded-lg border border-bronze text-bronze hover:bg-bronze hover:text-ivory text-sm font-medium transition-all duration-200"
+            >
+              Select Complete ($500)
+            </button>
+          </div>
+        </div>
+
+        <!-- Multi-Department & Enterprise Scoping Callout Bar -->
+        <div class="mt-8 glass-champagne rounded-2xl p-6 sm:p-7 border border-slateNavy/25 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-subtle">
+          <div class="flex items-start gap-4 max-w-3xl">
+            <div class="w-11 h-11 rounded-xl bg-slateNavy text-gold flex items-center justify-center shrink-0 mt-0.5">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                <path d="M9 22v-4h6v4"></path>
+                <path d="M8 6h.01"></path>
+                <path d="M16 6h.01"></path>
+                <path d="M12 6h.01"></path>
+                <path d="M12 10h.01"></path>
+                <path d="M12 14h.01"></path>
+                <path d="M16 10h.01"></path>
+                <path d="M16 14h.01"></path>
+                <path d="M8 10h.01"></path>
+                <path d="M8 14h.01"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal">Multi-Department &amp; Enterprise Scoping (4+ Departments)</h3>
+              <p class="mt-1.5 text-sm text-muted leading-relaxed">
+                Operating across 4 to 10+ business departments? Organization-wide RoPA and individual department Data Flow Diagrams (DFDs) are scoped separately based on department count and interview depth, with multi-department volume bundles available.
+              </p>
+            </div>
+          </div>
+          <button
+            type="button"
+            onclick="openInquiryModal('multi-dept')"
+            class="w-full lg:w-auto shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-slateNavy hover:bg-bronze text-ivory text-sm font-medium transition-colors shadow-sm"
+          >
+            Request Multi-Department Scope
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. VIRTUAL DPO (vDPO) SPOTLIGHT CARD (#1F2632) ==================== -->
+    <section id="vdpo" class="py-20 sm:py-24 border-t border-champagne bg-champagne/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-slateNavy border border-gold/30 p-8 sm:p-12 shadow-luxury overflow-hidden relative">
+          <!-- Subtle gold corner accent -->
+          <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gold/10 blur-3xl" aria-hidden="true"></div>
+
+          <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <!-- Left Column: Overview & Monthly Cadence -->
+            <div class="lg:col-span-7">
+              <p class="text-xs font-medium tracking-[0.2em] uppercase text-gold">Ongoing Privacy Governance</p>
+              <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-semibold text-ivory leading-tight">
+                Virtual Data Protection Officer (vDPO)
+              </h2>
+              <p class="mt-4 text-sm sm:text-base text-champagne/80 leading-relaxed max-w-2xl">
+                Maintain continuous DPDP readiness with a dedicated external privacy lead managing your grievance desk, DSAR logs, vendor reviews, and regulatory updates every month.
+              </p>
+
+              <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-champagne/90">
+                <div class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Designated privacy point-of-contact &amp; grievance oversight</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Monthly privacy operations log &amp; open-issues review</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Data Principal (DSAR) request &amp; grievance tracking support</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Privacy review for new SaaS tools, forms, and marketing trackers</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Quarterly policy &amp; notice updates as DPDP Rules evolve</span>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="w-4 h-4 text-gold shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Priority guidance during suspected data breach incidents</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Pricing & CTA Card -->
+            <div class="lg:col-span-5">
+              <div class="rounded-2xl bg-slateNavyLight/90 border border-gold/25 p-7 sm:p-8">
+                <p class="text-xs uppercase tracking-[0.16em] text-gold font-medium">Monthly Retainer</p>
+                <div class="mt-4 flex items-baseline gap-2">
+                  <span id="price-vdpo" class="font-serif text-4xl sm:text-5xl font-semibold text-ivory">$100</span>
+                  <span class="text-sm text-champagne/80 font-medium"><span class="currency-code">USD</span> / month</span>
+                </div>
+                <p class="mt-3 text-xs text-champagne/75 leading-relaxed">
+                  Cancel anytime, no long-term lock-in. Ideal as a standalone governance desk or immediately following any DPDP package.
+                </p>
+
+                <button
+                  id="cta-vdpo"
+                  type="button"
+                  onclick="openInquiryModal('vdpo')"
+                  class="mt-7 w-full py-3.5 px-5 rounded-lg bg-gold hover:bg-goldLight text-slateNavy text-sm font-semibold transition-colors shadow-sm"
+                >
+                  Start vDPO Retainer ($100/mo)
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. STANDALONE COMPLIANCE DOCUMENTS ==================== -->
+    <section id="documents" class="py-20 sm:py-24 border-t border-champagne">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <p class="text-xs font-medium tracking-[0.18em] uppercase text-bronze">À La Carte Catalog</p>
+            <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-semibold text-charcoal">Individual Compliance Documents</h2>
+            <p class="mt-3 text-base text-muted">
+              Need only specific policies or agreements? Order tailored, non-templated documents individually.
+            </p>
+          </div>
+
+          <!-- Synced USD / INR Pill Toggle -->
+          <div class="inline-flex items-center self-start p-1 rounded-full bg-white border border-champagne shadow-sm" role="group" aria-label="Documents currency selector">
+            <button type="button" data-currency="USD" onclick="setCurrency('USD')" class="currency-btn-light px-3.5 py-1.5 rounded-full text-xs font-medium transition-all duration-200">
+              USD $
+            </button>
+            <button type="button" data-currency="INR" onclick="setCurrency('INR')" class="currency-btn-light px-3.5 py-1.5 rounded-full text-xs font-medium transition-all duration-200">
+              INR ₹
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Document categories">
+          <button type="button" data-category="all" class="doc-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-medium bg-bronze text-ivory transition-colors">
+            All
+          </button>
+          <button type="button" data-category="website" class="doc-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-medium border border-bronze/25 text-charcoal/80 hover:bg-champagne/30 transition-colors">
+            Website &amp; Consent
+          </button>
+          <button type="button" data-category="governance" class="doc-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-medium border border-bronze/25 text-charcoal/80 hover:bg-champagne/30 transition-colors">
+            Governance &amp; Policies
+          </button>
+          <button type="button" data-category="vendors" class="doc-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-medium border border-bronze/25 text-charcoal/80 hover:bg-champagne/30 transition-colors">
+            Vendors &amp; Incidents
+          </button>
+        </div>
+
+        <!-- 3-Column Document Grid -->
+        <div id="documentsGrid" class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <!-- Dynamic Bundle Upgrade Callout Bar -->
+        <div class="mt-10 glass-card rounded-xl px-6 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-tan/40">
+          <div class="flex items-center gap-3">
+            <svg class="w-5 h-5 text-tan shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <p id="bundleCalloutText" class="text-sm text-charcoal">
+              Ordering 3 or more documents? Upgrade to the <span class="font-semibold">$150 Starter</span> or <span class="font-semibold">$300 Operational</span> package to save.
+            </p>
+          </div>
+          <a href="#packages" class="text-sm font-medium text-bronze hover:text-bronzeDark whitespace-nowrap underline underline-offset-4">
+            Compare Packages
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. HOW IT WORKS (4-STEP PROCESS) ==================== -->
+    <section id="process" class="py-20 sm:py-24 border-t border-champagne bg-champagne/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-xs font-medium tracking-[0.18em] uppercase text-bronze">Methodology</p>
+          <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-semibold text-charcoal">How It Works</h2>
+          <p class="mt-3 text-base text-muted">
+            A structured, low-friction workflow designed for founders, product teams, and operations leads.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="glass-card rounded-2xl p-6 sm:p-7">
+            <span class="font-serif text-3xl font-semibold text-tan">01</span>
+            <h3 class="mt-4 font-serif text-xl font-semibold text-charcoal">Discovery &amp; Stack Intake</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              Map your website forms, CRMs, analytics trackers, payment processors, and third-party vendors.
+            </p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6 sm:p-7">
+            <span class="font-serif text-3xl font-semibold text-tan">02</span>
+            <h3 class="mt-4 font-serif text-xl font-semibold text-charcoal">Gap Assessment</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              Identify missing privacy notices, non-compliant consent checkboxes, retention gaps, and processor risks.
+            </p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6 sm:p-7">
+            <span class="font-serif text-3xl font-semibold text-tan">03</span>
+            <h3 class="mt-4 font-serif text-xl font-semibold text-charcoal">Custom Documentation</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              Every policy, SOP, and agreement is drafted for your actual operational workflows—never generic copy-paste.
+            </p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6 sm:p-7">
+            <span class="font-serif text-3xl font-semibold text-tan">04</span>
+            <h3 class="mt-4 font-serif text-xl font-semibold text-charcoal">Handover &amp; Ongoing Oversight</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              Receive ready-to-publish files with implementation guidance, plus optional <span id="processVdpoPrice">$100/mo</span> vDPO support.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. FAQ ACCORDION ==================== -->
+    <section id="faq" class="py-20 sm:py-24 border-t border-champagne">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+          <p class="text-xs font-medium tracking-[0.18em] uppercase text-bronze">Clarity Before You Start</p>
+          <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-semibold text-charcoal">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="mt-12 space-y-4" id="faqAccordion">
+          <!-- FAQ 1 -->
+          <div class="faq-item glass-card rounded-xl overflow-hidden">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left focus:outline-none">
+              <span class="font-medium text-sm sm:text-base text-charcoal">When does India's DPDP Act enforcement begin?</span>
+              <svg class="faq-chevron w-4 h-4 text-bronze shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-6 pb-5 text-sm text-muted leading-relaxed">
+                Full enforcement of Data Fiduciary obligations under India's Digital Personal Data Protection (DPDP) Act—including privacy notices, verifiable consent, breach reporting, and statutory penalties of up to INR 250 Crore—begins on May 13, 2027.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item glass-card rounded-xl overflow-hidden">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left focus:outline-none">
+              <span class="font-medium text-sm sm:text-base text-charcoal">How long does a DPDP compliance package take to deliver?</span>
+              <svg class="faq-chevron w-4 h-4 text-bronze shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-6 pb-5 text-sm text-muted leading-relaxed">
+                Standard turnaround is 5 to 10 business days depending on your selected package and the complexity of your software stack. Standalone compliance documents are typically delivered within 2 to 4 business days after intake completion.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item glass-card rounded-xl overflow-hidden">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left focus:outline-none">
+              <span class="font-medium text-sm sm:text-base text-charcoal">How is multi-department RoPA &amp; DFD work scoped?</span>
+              <svg class="faq-chevron w-4 h-4 text-bronze shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-6 pb-5 text-sm text-muted leading-relaxed">
+                Standard packages cover up to 2 or 3 core departments. Organizations operating 4 or more departments are scoped separately by department count and interview depth, with structured multi-department volume bundles available.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item glass-card rounded-xl overflow-hidden">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left focus:outline-none">
+              <span class="font-medium text-sm sm:text-base text-charcoal">Can I combine a one-time DPDP package with the $100/mo vDPO service?</span>
+              <svg class="faq-chevron w-4 h-4 text-bronze shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-6 pb-5 text-sm text-muted leading-relaxed">
+                Yes. Most growing businesses start with the Operational or Complete DPDP package to establish their baseline documentation, and then transition into the monthly Virtual DPO retainer for ongoing DSAR handling, grievance tracking, new vendor reviews, and quarterly regulatory updates.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item glass-card rounded-xl overflow-hidden">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left focus:outline-none">
+              <span class="font-medium text-sm sm:text-base text-charcoal">Are these documents generic templates?</span>
+              <svg class="faq-chevron w-4 h-4 text-bronze shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-6 pb-5 text-sm text-muted leading-relaxed">
+                No. Every package and standalone policy is drafted around your actual website forms, CRM, analytics trackers, payment processors, and retention schedules—never generic copy-paste boilerplate.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="faq-item glass-card rounded-xl overflow-hidden">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left focus:outline-none">
+              <span class="font-medium text-sm sm:text-base text-charcoal">Do you provide formal legal representation?</span>
+              <svg class="faq-chevron w-4 h-4 text-bronze shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-6 pb-5 text-sm text-muted leading-relaxed">
+                Zorphea Compliance operates as an independent data privacy consultancy focused on operational readiness documentation, technical consent workflows, and Virtual DPO advisory. We are not a law firm and do not provide formal legal representation or statutory legal opinions.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. DIRECT CONTACT STRIP ==================== -->
+    <section id="contact" class="py-20 sm:py-24 border-t border-champagne bg-champagne/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-xs font-medium tracking-[0.18em] uppercase text-bronze">Direct Advisory Desk</p>
+          <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-semibold text-charcoal">Get in Touch with Zorphea Compliance</h2>
+          <p class="mt-3 text-base text-muted">
+            Have a specific compliance question or want to scope a custom stack audit? Reach out directly via email, phone, or WhatsApp.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Email Card -->
+          <div class="glass-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-champagne/40 border border-bronze/20 flex items-center justify-center text-bronze">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <p class="mt-5 text-xs uppercase tracking-[0.14em] text-bronze font-medium">Direct Email</p>
+              <a href="mailto:aakashaamle9@gmail.com" class="mt-2 block font-serif text-2xl font-semibold text-charcoal hover:text-bronze transition-colors break-all">
+                aakashaamle9@gmail.com
+              </a>
+              <p class="mt-2 text-sm text-muted">
+                Send your website URL or compliance requirements for a same-day fixed-scope confirmation.
+              </p>
+            </div>
+            <div class="mt-6">
+              <a
+                href="mailto:aakashaamle9@gmail.com?subject=Zorphea%20Compliance%20Inquiry"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-bronze hover:bg-bronzeDark text-ivory text-sm font-medium transition-colors"
+              >
+                Send Email
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Phone & WhatsApp Card -->
+          <div class="glass-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-champagne/40 border border-bronze/20 flex items-center justify-center text-bronze">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <p class="mt-5 text-xs uppercase tracking-[0.14em] text-bronze font-medium">Phone &amp; WhatsApp</p>
+              <a href="tel:+917718995120" class="mt-2 block font-serif text-2xl font-semibold text-charcoal hover:text-bronze transition-colors">
+                +91 7718995120
+              </a>
+              <p class="mt-2 text-sm text-muted">
+                Available for quick readiness discussions, package guidance, and urgent breach advisory.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a
+                href="tel:+917718995120"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-bronze text-bronze hover:bg-bronze hover:text-ivory text-sm font-medium transition-colors"
+              >
+                Call Now
+              </a>
+              <a
+                href="https://wa.me/917718995120?text=Hello%20Zorphea%20Compliance%2C%20I%20would%20like%20to%20discuss%20DPDP%20compliance%20services."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-slateNavy hover:bg-bronze text-ivory text-sm font-medium transition-colors"
+              >
+                WhatsApp Chat
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 9. FOOTER (#1F2632) ==================== -->
+  <footer class="border-t border-gold/25 bg-slateNavy pt-14 pb-10 text-champagne">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-gold/20">
+        <div>
+          <!-- Footer Brand Wordmark (Text-Only) -->
+          <a href="#top" class="inline-flex items-center focus:outline-none">
+            <span class="font-serif text-xl sm:text-2xl font-semibold tracking-[0.14em] uppercase text-gold leading-none">Zorphea</span>
+            <span class="border-l border-gold/35 pl-3 ml-3 text-[10px] sm:text-[11px] tracking-[0.24em] uppercase text-champagne font-medium leading-none">
+              COMPLIANCE
+            </span>
+          </a>
+
+          <p class="mt-4 text-sm text-champagne/80">
+            <a href="mailto:aakashaamle9@gmail.com" class="hover:text-gold transition-colors">aakashaamle9@gmail.com</a>
+            <span class="mx-2 text-gold/40">|</span>
+            <a href="tel:+917718995120" class="hover:text-gold transition-colors">+91 7718995120</a>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-6 text-sm text-champagne/80">
+          <a href="#packages" class="hover:text-gold transition-colors">DPDP Packages</a>
+          <a href="#vdpo" class="hover:text-gold transition-colors">Virtual DPO</a>
+          <a href="#documents" class="hover:text-gold transition-colors">Documents</a>
+          <a href="#process" class="hover:text-gold transition-colors">Process</a>
+          <a href="#faq" class="hover:text-gold transition-colors">FAQ</a>
+        </div>
+      </div>
+
+      <div class="mt-8 space-y-3">
+        <p class="text-xs text-champagne/75 leading-relaxed">
+          <span class="font-medium text-gold">Disclaimer:</span> Zorphea Compliance provides independent data privacy consulting, operational readiness documentation, and Virtual DPO advisory services. We are not a law firm and do not provide formal legal representation or statutory legal opinions.
+        </p>
+        <p class="text-xs text-champagne/55">
+          &copy; <span id="currentYear"></span> Zorphea Compliance (compliance.zorphea.in). All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE INQUIRY / ORDER MODAL ==================== -->
+  <div
+    id="inquiryModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slateNavy/75 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="relative w-full max-w-lg bg-ivory border border-bronze/30 rounded-2xl shadow-2xl max-h-[92vh] overflow-y-auto overflow-x-hidden">
+      <!-- Modal Header (#1F2632) -->
+      <div class="flex items-center justify-between px-6 py-5 bg-slateNavy border-b border-gold/25">
+        <div>
+          <p class="text-[10px] uppercase tracking-[0.2em] text-gold font-medium">Zorphea | Compliance</p>
+          <h3 id="modalTitle" class="mt-1 font-serif text-lg sm:text-xl font-semibold text-ivory leading-tight">
+            Request Compliance Scope
+          </h3>
+        </div>
+        <button
+          type="button"
+          onclick="closeInquiryModal()"
+          aria-label="Close modal"
+          class="p-2 rounded-lg text-champagne/80 hover:text-ivory hover:bg-slateNavyLight transition-colors"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Form State -->
+      <form id="inquiryForm" class="p-6 space-y-4" novalidate>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="fullName" class="block text-xs font-medium uppercase tracking-[0.1em] text-charcoal/80 mb-1.5">
+              Full Name *
+            </label>
+            <input
+              id="fullName"
+              name="fullName"
+              type="text"
+              required
+              placeholder="Aarav Sharma"
+              class="w-full px-3.5 py-2.5 text-sm bg-white border border-bronze/25 rounded-lg text-charcoal focus:outline-none focus:border-bronze"
+            />
+          </div>
+          <div>
+            <label for="workEmail" class="block text-xs font-medium uppercase tracking-[0.1em] text-charcoal/80 mb-1.5">
+              Work Email *
+            </label>
+            <input
+              id="workEmail"
+              name="workEmail"
+              type="email"
+              required
+              placeholder="name@company.com"
+              class="w-full px-3.5 py-2.5 text-sm bg-white border border-bronze/25 rounded-lg text-charcoal focus:outline-none focus:border-bronze"
+            />
+          </div>
+        </div>
+
+        <div>
+          <label for="selectedService" class="block text-xs font-medium uppercase tracking-[0.1em] text-charcoal/80 mb-1.5">
+            Selected Service *
+          </label>
+          <select
+            id="selectedService"
+            name="selectedService"
+            required
+            class="w-full px-3.5 py-2.5 text-sm bg-white border border-bronze/25 rounded-lg text-charcoal focus:outline-none focus:border-bronze"
+          >
+            <!-- Dynamically populated & synced with active currency -->
+          </select>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="companyUrl" class="block text-xs font-medium uppercase tracking-[0.1em] text-charcoal/80 mb-1.5">
+              Company / Website URL *
+            </label>
+            <input
+              id="companyUrl"
+              name="companyUrl"
+              type="text"
+              required
+              placeholder="https://yourcompany.com"
+              class="w-full px-3.5 py-2.5 text-sm bg-white border border-bronze/25 rounded-lg text-charcoal focus:outline-none focus:border-bronze"
+            />
+          </div>
+          <div>
+            <label for="departmentCount" class="block text-xs font-medium uppercase tracking-[0.1em] text-charcoal/80 mb-1.5">
+              Number of Departments
+            </label>
+            <select
+              id="departmentCount"
+              name="departmentCount"
+              class="w-full px-3.5 py-2.5 text-sm bg-white border border-bronze/25 rounded-lg text-charcoal focus:outline-none focus:border-bronze"
+            >
+              <option value="">Select department range</option>
+              <option value="1–2 Departments">1–2 Departments</option>
+              <option value="3 Departments">3 Departments</option>
+              <option value="4–6 Departments">4–6 Departments</option>
+              <option value="7–10 Departments">7–10 Departments</option>
+              <option value="10+ Departments">10+ Departments</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="projectNotes" class="block text-xs font-medium uppercase tracking-[0.1em] text-charcoal/80 mb-1.5">
+            Project Notes (Optional)
+          </label>
+          <textarea
+            id="projectNotes"
+            name="projectNotes"
+            rows="3"
+            placeholder="Share your tech stack, timeline, or specific questions..."
+            class="w-full px-3.5 py-2.5 text-sm bg-white border border-bronze/25 rounded-lg text-charcoal focus:outline-none focus:border-bronze resize-none"
+          ></textarea>
+        </div>
+
+        <!-- DPDP-Compliant Unticked Consent Checkbox -->
+        <div class="pt-1">
+          <label class="flex items-start gap-3 cursor-pointer">
+            <input
+              id="dpdpConsent"
+              name="dpdpConsent"
+              type="checkbox"
+              required
+              class="mt-1 w-4 h-4 rounded border-bronze/40 text-bronze focus:ring-bronze"
+            />
+            <span class="text-xs text-charcoal leading-relaxed">
+              I consent to Zorphea Compliance processing the details submitted above solely to respond to my compliance inquiry and prepare a scope proposal. *
+            </span>
+          </label>
+          <p class="mt-2 pl-7 text-[11px] text-muted leading-relaxed">
+            First-Layer Notice: Data collected is limited to your contact and scope details, is never sold to third parties, and can be erased at any time by emailing aakashaamle9@gmail.com.
+          </p>
+        </div>
+
+        <!-- Validation Error Banner -->
+        <div id="formError" class="hidden px-3.5 py-2.5 rounded-lg bg-red-50 border border-red-200 text-xs text-red-700"></div>
+
+        <button
+          type="submit"
+          class="w-full py-3.5 px-5 rounded-lg bg-bronze hover:bg-bronzeDark text-ivory text-sm font-medium transition-colors shadow-subtle"
+        >
+          Prepare Inquiry &amp; Continue
+        </button>
+      </form>
+
+      <!-- Confirmation State (Direct WhatsApp & Email Dispatch) -->
+      <div id="inquirySuccess" class="hidden p-6 sm:p-7 space-y-5">
+        <div class="w-12 h-12 rounded-full bg-champagne/40 border border-bronze/30 flex items-center justify-center text-bronze">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+
+        <div>
+          <h4 class="font-serif text-2xl font-semibold text-charcoal">Inquiry Ready to Dispatch</h4>
+          <p class="mt-2 text-sm text-muted leading-relaxed">
+            Your details have been formatted below. Choose WhatsApp or Email to send your request directly to our advisory desk.
+          </p>
+        </div>
+
+        <div id="inquirySummaryBox" class="p-4 rounded-xl bg-white border border-bronze/20 text-xs text-charcoal space-y-1.5"></div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+          <a
+            id="whatsappDispatchBtn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-slateNavy hover:bg-bronze text-ivory text-xs sm:text-sm font-medium transition-colors text-center"
+          >
+            Send via WhatsApp (+91 7718995120)
+          </a>
+          <a
+            id="emailDispatchBtn"
+            href="#"
+            class="inline-flex items-center justify-center gap-2 py-3 px-4 rounded-lg bg-bronze hover:bg-bronzeDark text-ivory text-xs sm:text-sm font-medium transition-colors text-center"
+          >
+            Send via Email (aakashaamle9@gmail.com)
+          </a>
+        </div>
+
+        <button
+          type="button"
+          onclick="resetInquiryModal()"
+          class="w-full py-2 text-xs font-medium text-muted hover:text-charcoal transition-colors"
+        >
+          Edit Details
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // Set current year in footer
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // ==================== CURRENCY & PRICING DATA ====================
+    let activeCurrency = 'USD';
+    let activeDocCategory = 'all';
+
+    const coreServices = {
+      consultation: {
+        id: 'consultation',
+        label: 'Readiness Consultation Call',
+        USD: null,
+        INR: null
+      },
+      starter: {
+        id: 'starter',
+        label: 'Starter Readiness',
+        USD: '$150',
+        INR: '₹13,999',
+        period: 'One-Time'
+      },
+      operational: {
+        id: 'operational',
+        label: 'Operational Compliance',
+        USD: '$300',
+        INR: '₹27,999',
+        period: 'One-Time'
+      },
+      complete: {
+        id: 'complete',
+        label: 'Complete DPDP Pack',
+        USD: '$500',
+        INR: '₹45,999',
+        period: 'One-Time'
+      },
+      'multi-dept': {
+        id: 'multi-dept',
+        label: 'Multi-Department RoPA & DFD Scope (4+ Depts)',
+        USD: null,
+        INR: null
+      },
+      vdpo: {
+        id: 'vdpo',
+        label: 'Virtual DPO (vDPO) Retainer',
+        USD: '$100',
+        INR: '₹9,000',
+        period: 'month'
+      }
+    };
+
+    const standaloneDocuments = [
+      {
+        id: 'doc-cookie',
+        title: 'Cookie Policy & Consent Banner Copy',
+        USD: '$29',
+        INR: '₹2,499',
+        category: 'website',
+        categoryLabel: 'Website & Consent',
+        description: 'Categorized cookie disclosures plus equal-weight Accept/Reject banner microcopy.'
+      },
+      {
+        id: 'doc-form-consent',
+        title: 'Form Consent & Layered Notice Copy',
+        USD: '$29',
+        INR: '₹2,499',
+        category: 'website',
+        categoryLabel: 'Website & Consent',
+        description: 'Purpose-specific, unticked checkbox copy and first-layer notices for lead/contact forms.'
+      },
+      {
+        id: 'doc-privacy-notice',
+        title: 'DPDP Website Privacy Notice',
+        USD: '$49',
+        INR: '₹4,499',
+        category: 'website',
+        categoryLabel: 'Website & Consent',
+        description: 'Custom privacy notice tailored to your actual data collection, retention, and processor stack.'
+      },
+      {
+        id: 'doc-retention',
+        title: 'Data Retention & Erasure Policy',
+        USD: '$49',
+        INR: '₹4,499',
+        category: 'governance',
+        categoryLabel: 'Governance & Policies',
+        description: 'Retention schedules, deletion triggers, and erasure verification procedures.'
+      },
+      {
+        id: 'doc-dsar',
+        title: 'Data Principal Rights (DSAR) & Grievance SOP',
+        USD: '$49',
+        INR: '₹4,499',
+        category: 'governance',
+        categoryLabel: 'Governance & Policies',
+        description: 'Step-by-step workflow and request form copy for access, correction, erasure, and grievance handling.'
+      },
+      {
+        id: 'doc-employee',
+        title: 'Employee Data Protection Policy',
+        USD: '$59',
+        INR: '₹5,499',
+        category: 'governance',
+        categoryLabel: 'Governance & Policies',
+        description: 'Internal HR and staff personal data processing standards.'
+      },
+      {
+        id: 'doc-dpa',
+        title: 'Data Processing Agreement (DPA)',
+        USD: '$69',
+        INR: '₹6,499',
+        category: 'vendors',
+        categoryLabel: 'Vendors & Incidents',
+        description: 'Processor contract template for third-party SaaS, cloud, and payment vendors.'
+      },
+      {
+        id: 'doc-ropa',
+        title: 'RoPA & Data Flow Map Template',
+        USD: '$79',
+        INR: '₹7,499',
+        category: 'governance',
+        categoryLabel: 'Governance & Policies',
+        description: 'Structured Record of Processing Activities and cross-system data mapping workbook.'
+      },
+      {
+        id: 'doc-breach',
+        title: '72-Hour Data Breach Response Playbook',
+        USD: '$79',
+        INR: '₹7,499',
+        category: 'vendors',
+        categoryLabel: 'Vendors & Incidents',
+        description: 'Incident escalation matrix, internal SOP, and Data Protection Board notification templates.'
+      }
+    ];
+
+    // Helper: Format display label for any service ID in active currency
+    function getServiceDisplayLabel(serviceId) {
+      if (serviceId === 'consultation') return coreServices.consultation.label;
+      if (serviceId === 'multi-dept') return coreServices['multi-dept'].label;
+      if (coreServices[serviceId]) {
+        const s = coreServices[serviceId];
+        const price = s[activeCurrency];
+        if (serviceId === 'vdpo') {
+          return `${s.label} — ${price} ${activeCurrency}/month`;
+        }
+        return `${s.label} — ${price} ${activeCurrency}`;
+      }
+      const doc = standaloneDocuments.find(d => d.id === serviceId);
+      if (doc) {
+        return `${doc.title} — ${doc[activeCurrency]} ${activeCurrency}`;
+      }
+      return coreServices.consultation.label;
+    }
+
+    // Sync all currency toggles, prices, CTAs, document cards, and modal dropdown
+    function setCurrency(currency) {
+      activeCurrency = currency === 'INR' ? 'INR' : 'USD';
+
+      // 1. Update dark-surface toggle pills (Navbar & Mobile Drawer)
+      document.querySelectorAll('.currency-btn-dark').forEach(btn => {
+        const isActive = btn.dataset.currency === activeCurrency;
+        if (isActive) {
+          btn.classList.add('bg-gold', 'text-slateNavy', 'shadow-sm');
+          btn.classList.remove('text-champagne/80', 'hover:text-ivory');
+        } else {
+          btn.classList.remove('bg-gold', 'text-slateNavy', 'shadow-sm');
+          btn.classList.add('text-champagne/80', 'hover:text-ivory');
+        }
+      });
+
+      // 2. Update light-surface toggle pills (Packages & Documents)
+      document.querySelectorAll('.currency-btn-light').forEach(btn => {
+        const isActive = btn.dataset.currency === activeCurrency;
+        if (isActive) {
+          btn.classList.add('bg-bronze', 'text-ivory', 'shadow-sm');
+          btn.classList.remove('text-charcoal/75', 'hover:text-bronze');
+        } else {
+          btn.classList.remove('bg-bronze', 'text-ivory', 'shadow-sm');
+          btn.classList.add('text-charcoal/75', 'hover:text-bronze');
+        }
+      });
+
+      // 3. Update currency code labels
+      document.querySelectorAll('.currency-code').forEach(el => {
+        el.textContent = activeCurrency;
+      });
+
+      // 4. Update Package & vDPO prices and CTA buttons
+      document.getElementById('price-starter').textContent = coreServices.starter[activeCurrency];
+      document.getElementById('price-operational').textContent = coreServices.operational[activeCurrency];
+      document.getElementById('price-complete').textContent = coreServices.complete[activeCurrency];
+      document.getElementById('price-vdpo').textContent = coreServices.vdpo[activeCurrency];
+
+      document.getElementById('cta-starter').textContent = `Select Starter (${coreServices.starter[activeCurrency]})`;
+      document.getElementById('cta-operational').textContent = `Select Operational (${coreServices.operational[activeCurrency]})`;
+      document.getElementById('cta-complete').textContent = `Select Complete (${coreServices.complete[activeCurrency]})`;
+      document.getElementById('cta-vdpo').textContent = `Start vDPO Retainer (${coreServices.vdpo[activeCurrency]}/mo)`;
+
+      // 5. Update Bundle Callout Bar & Process vDPO mention
+      document.getElementById('bundleCalloutText').innerHTML = `
+        Ordering 3 or more documents? Upgrade to the <span class="font-semibold">${coreServices.starter[activeCurrency]} Starter</span> or <span class="font-semibold">${coreServices.operational[activeCurrency]} Operational</span> package to save.
+      `;
+      document.getElementById('processVdpoPrice').textContent = `${coreServices.vdpo[activeCurrency]}/mo`;
+
+      // 6. Re-render Standalone Documents grid
+      renderDocuments(activeDocCategory);
+
+      // 7. Re-populate Inquiry Modal dropdown while preserving current selection
+      populateServiceDropdown(selectedServiceInput.value || 'consultation');
+    }
+
+    // Render Standalone Documents Grid
+    const documentsGrid = document.getElementById('documentsGrid');
+    function renderDocuments(filterCategory = 'all') {
+      activeDocCategory = filterCategory;
+      const filtered = filterCategory === 'all'
+        ? standaloneDocuments
+        : standaloneDocuments.filter(doc => doc.category === filterCategory);
+
+      documentsGrid.innerHTML = filtered.map(doc => `
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-bronze/50 transition-all duration-200 shadow-subtle">
+          <div>
+            <div class="flex items-center justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-[0.12em] text-bronze font-medium">${doc.categoryLabel}</span>
+              <span class="font-serif text-xl font-semibold text-charcoal">${doc[activeCurrency]} <span class="text-xs font-sans font-normal text-muted">${activeCurrency}</span></span>
+            </div>
+            <h3 class="mt-3 font-serif text-lg font-semibold text-charcoal leading-snug">${doc.title}</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">${doc.description}</p>
+          </div>
+          <button
+            type="button"
+            onclick="openInquiryModal('${doc.id}')"
+            class="mt-6 w-full py-2.5 px-4 rounded-lg border border-bronze/40 text-bronze hover:bg-bronze hover:text-ivory text-xs sm:text-sm font-medium transition-colors"
+          >
+            Order Document (${doc[activeCurrency]})
+          </button>
+        </div>
+      `).join('');
+    }
+
+    // Category Filter Tab Logic
+    const filterButtons = document.querySelectorAll('.doc-filter-btn');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-bronze', 'text-ivory');
+          b.classList.add('border', 'border-bronze/25', 'text-charcoal/80', 'hover:bg-champagne/30');
+        });
+        btn.classList.add('bg-bronze', 'text-ivory');
+        btn.classList.remove('border', 'border-bronze/25', 'text-charcoal/80', 'hover:bg-champagne/30');
+        renderDocuments(btn.dataset.category);
+      });
+    });
+
+    // Populate Inquiry Modal Service Dropdown with Active Currency
+    const selectedServiceInput = document.getElementById('selectedService');
+    function populateServiceDropdown(selectedId = 'consultation') {
+      selectedServiceInput.innerHTML = `
+        <option value="consultation">${coreServices.consultation.label}</option>
+        <optgroup label="DPDP Compliance Packages">
+          <option value="starter">${getServiceDisplayLabel('starter')}</option>
+          <option value="operational">${getServiceDisplayLabel('operational')}</option>
+          <option value="complete">${getServiceDisplayLabel('complete')}</option>
+          <option value="multi-dept">${coreServices['multi-dept'].label}</option>
+        </optgroup>
+        <optgroup label="Ongoing Governance">
+          <option value="vdpo">${getServiceDisplayLabel('vdpo')}</option>
+        </optgroup>
+        <optgroup label="Standalone Documents">
+          ${standaloneDocuments.map(doc => `<option value="${doc.id}">${getServiceDisplayLabel(doc.id)}</option>`).join('')}
+        </optgroup>
+      `;
+      selectedServiceInput.value = selectedId;
+    }
+
+    // Initialize default currency (USD)
+    setCurrency('USD');
+
+    // ==================== MOBILE MENU LOGIC ====================
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      document.getElementById('menuIconOpen').classList.remove('hidden');
+      document.getElementById('menuIconClose').classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        document.getElementById('menuIconOpen').classList.add('hidden');
+        document.getElementById('menuIconClose').classList.remove('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // ==================== FAQ ACCORDION LOGIC ====================
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      const trigger = item.querySelector('.faq-trigger');
+      trigger.addEventListener('click', () => {
+        const isOpen = item.classList.contains('open');
+        faqItems.forEach(i => i.classList.remove('open'));
+        if (!isOpen) {
+          item.classList.add('open');
+        }
+      });
+    });
+
+    // ==================== INQUIRY MODAL LOGIC ====================
+    const inquiryModal = document.getElementById('inquiryModal');
+    const inquiryForm = document.getElementById('inquiryForm');
+    const inquirySuccess = document.getElementById('inquirySuccess');
+    const formError = document.getElementById('formError');
+
+    function openInquiryModal(serviceId = 'consultation') {
+      resetInquiryModal();
+      populateServiceDropdown(serviceId);
+      inquiryModal.classList.remove('hidden');
+      inquiryModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeInquiryModal() {
+      inquiryModal.classList.add('hidden');
+      inquiryModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function resetInquiryModal() {
+      inquiryForm.classList.remove('hidden');
+      inquirySuccess.classList.add('hidden');
+      formError.classList.add('hidden');
+      formError.textContent = '';
+    }
+
+    inquiryModal.addEventListener('click', (e) => {
+      if (e.target === inquiryModal) {
+        closeInquiryModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !inquiryModal.classList.contains('hidden')) {
+        closeInquiryModal();
+      }
+    });
+
+    // Form Validation & Dispatch Link Generation
+    inquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formError.classList.add('hidden');
+
+      const serviceId = selectedServiceInput.value;
+      const serviceLabel = getServiceDisplayLabel(serviceId);
+      const name = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('workEmail').value.trim();
+      const company = document.getElementById('companyUrl').value.trim();
+      const departments = document.getElementById('departmentCount').value;
+      const notes = document.getElementById('projectNotes').value.trim();
+      const consent = document.getElementById('dpdpConsent').checked;
+
+      if (!name || !email || !company) {
+        formError.textContent = 'Please complete your full name, work email, and company or website URL.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        formError.textContent = 'Please enter a valid work email address.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      if (!consent) {
+        formError.textContent = 'Please check the DPDP consent box to proceed with your inquiry.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      const messageLines = [
+        'Hello Zorphea Compliance,',
+        '',
+        `Service Requested: ${serviceLabel}`,
+        `Preferred Currency: ${activeCurrency}`,
+        `Name: ${name}`,
+        `Work Email: ${email}`,
+        `Company / Website: ${company}`,
+        departments ? `Departments: ${departments}` : 'Departments: Not specified',
+        notes ? `Notes: ${notes}` : 'Notes: N/A'
+      ];
+      const fullMessage = messageLines.join('\n');
+
+      const waUrl = `https://wa.me/917718995120?text=${encodeURIComponent(fullMessage)}`;
+      const mailtoUrl = `mailto:aakashaamle9@gmail.com?subject=${encodeURIComponent('Zorphea Compliance Inquiry: ' + serviceLabel)}&body=${encodeURIComponent(fullMessage)}`;
+
+      document.getElementById('whatsappDispatchBtn').href = waUrl;
+      document.getElementById('emailDispatchBtn').href = mailtoUrl;
+
+      document.getElementById('inquirySummaryBox').innerHTML = `
+        <p><span class="font-medium text-bronze">Service:</span> ${escapeHtml(serviceLabel)}</p>
+        <p><span class="font-medium text-bronze">Currency:</span> ${escapeHtml(activeCurrency)}</p>
+        <p><span class="font-medium text-bronze">Name:</span> ${escapeHtml(name)}</p>
+        <p><span class="font-medium text-bronze">Email:</span> ${escapeHtml(email)}</p>
+        <p><span class="font-medium text-bronze">Company:</span> ${escapeHtml(company)}</p>
+        ${departments ? `<p><span class="font-medium text-bronze">Departments:</span> ${escapeHtml(departments)}</p>` : ''}
+      `;
+
+      inquiryForm.classList.add('hidden');
+      inquirySuccess.classList.remove('hidden');
+    });
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, (m) => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+      }[m]));
+    }
+  </script>
+</body>
+</html>
+```
